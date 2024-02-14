@@ -1,4 +1,4 @@
-# ####Proyecto Software!
+# Proyecto Software!
 #### Modelo Conceptual
 * [Enunciado del proyecto](Enuncuado-Del-Proyecto)
 * [Modelo Conceptual](Modelo-Conceptual)
