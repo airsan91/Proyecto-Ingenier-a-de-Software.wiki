@@ -1,5 +1,5 @@
 |Nombre|Correo|Funcion|
 |------|------|-------|
-|Erick|etrujillov1@ucentral.edu.co|desarrollador|
-|Santiago|sezquivelv@ucentral.edu.co|Desarrollador|
-|Giovanny|vinni9@gmail.com|Supervisor|
+|Erick Trujillo|etrujillov1@ucentral.edu.co|desarrollador|
+|Santiago Esquivel|sezquivelv@ucentral.edu.co|Desarrollador|
+|Giovanny Briceño|vinni9@gmail.com|Supervisor|
