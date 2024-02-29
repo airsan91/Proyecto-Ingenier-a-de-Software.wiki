@@ -8,5 +8,5 @@
 |[CU06](CU06)|Servicio al cliente|Alta|
 |[CU07](CU07)|Estado de solicitud de tarjeta|Media|
 |[CU08](CU08)|Registrar compra automáticamente|Media|
-|[CU09](CU09)|Autenticación de empleadosAlta||
+|[CU09](CU09)|Autenticación de empleados|Alta|
 |[CU010](CU010)|Solicitar tarjeta de crédito|Alta|
