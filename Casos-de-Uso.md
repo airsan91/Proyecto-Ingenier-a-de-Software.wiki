@@ -1,6 +1,6 @@
 |Código| Nombre corto | Prioridad|
 |-------|-----|----|
-|CU01|Resumen de transacciones||
+|[CU01](CU01)|Resumen de transacciones||
 |CU02|Bloqueo y desbloqueo de tarjeta||
 |CU03|Fecha de pago tarjeta||
 |CU04|Extractos||
