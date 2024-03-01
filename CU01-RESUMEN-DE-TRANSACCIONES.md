@@ -3,7 +3,7 @@
 |Campo|Información|
 |-----|-----|
 |Autor|Ericktv1|
-|Actores| Cliente|
+|Nombre| Resumen de transacciones|
 |Descripción| El cliente en el momento de acceder al sistema puede visualizar un resumen de todas las transacciones realizadas con su tarjeta de crédito.|
 |Datos Entrada| N/A
 |Datos Salida| fecha, descripción de transacción(elemento comprado), monto, establecimiento|
