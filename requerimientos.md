@@ -8,5 +8,5 @@ RQ-05| En el momento de realizar la compra, se le notificara al cliente por medi
 RQ-06| El sistema contara con una opción de servicio al cliente, al cual el usuario va a poder acceder para obtener una asistencia virtual ya sea para consultas, resolución de problemas y soportes técnicos relacionados con la tarjeta de crédito. | Cliente|Giovanny
 RQ-07|El sistema debe enviar notificaciones a los usuarios sobre el estado de su solicitud de tarjeta de crédito, la aprobación o rechazo, y otros eventos importantes. | Cliente Banco|Giovanny
 RQ-08|Cada compra debe registrarse automáticamente en el sistema, incluyendo el monto de la compra y el número de cuotas (si aplica).| Cliente Banco|Giovanny
-RQ-09|El sistema debe permitir que los empleados se autentiquen utilizando un nombre de usuario y una contraseña.| Empleado|Santiago
+RQ-09|El sistema debe permitir que los empleados se autentiquen utilizando un nombre de usuario y una contraseña.| Empleado|Giovanny
 RQ-10|Los usuarios deben poder solicitar una tarjeta de crédito proporcionando información personal básica, como nombre, documento de identidad, ingresos, gastos y deudas.| Empleado|Giovanny
