@@ -1,6 +1,6 @@
 # Proyecto Software!
 #### Modelo Conceptual
-* [Enunciado del proyecto](Enuncuado-Del-Proyecto)
+* [Enunciado del proyecto](Enunciado-Del-Proyecto)
 * [Modelo Conceptual](Modelo-Conceptual)
 ---------
 #### Análisis
