@@ -7,3 +7,7 @@
 * [Requerimientos](requerimientos)
 * [Casos de Uso](Casos-de-Uso)
 ---------
+#### Diagramas 
+* [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso)
+* [Diagrama de Secuencia](Diagrama-de-Secuencia)
+* [Diagrama Entidad Relación](Diagrama-Entidad-Relación)
