@@ -9,5 +9,6 @@
 ---------
 #### Diagramas 
 * [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso)
+* [Diagrama de Clases](Diagrama-de-Clases)
 * [Diagrama de Secuencia](Diagrama-de-Secuencia)
 * [Diagrama Entidad Relación](Diagrama-Entidad-Relación)
