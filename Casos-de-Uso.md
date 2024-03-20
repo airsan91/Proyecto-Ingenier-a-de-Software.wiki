@@ -1,6 +1,6 @@
 |Código| Nombre corto | Prioridad|
 |-------|-----|----|
-|[CU01](CU01)|visualizar resumen de transacciones realizadas|Media|
+|[CU01](CU01)|Visualizar resumen de transacciones realizadas|Media|
 |[CU02](CU02)|Bloquear tarjeta de credito |Alta|
 |[CU03](CU03)|Notificar fecha de pago tarjeta|Alta|
 |[CU04](CU04)|Generar extractos|Media|
