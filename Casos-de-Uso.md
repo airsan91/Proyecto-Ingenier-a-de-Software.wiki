@@ -11,3 +11,4 @@
 |[CU09](CU09)|Autenticar empleados|Alta|
 |[CU010](CU010)|Solicitar tarjeta de crédito|Alta|
 |[CU011](CU11)|Desbloquear tarjeta de crédito |Alta|
+|[CU012](CU12)|Autenticar clientes |Alta|
