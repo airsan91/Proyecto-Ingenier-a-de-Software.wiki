@@ -10,4 +10,4 @@ RQ-07|El sistema debe enviar notificaciones a los usuarios sobre el estado de su
 RQ-08|Cada compra debe registrarse automáticamente en el sistema, incluyendo la fecha, el establecimiento donde se realizo la compra, el monto de la compra y el número de cuotas (si aplica).| Cliente Banco|Giovanny
 RQ-09|El sistema debe permitir que los empleados se autentiquen utilizando un nombre de usuario y una contraseña.| Empleado|Giovanny
 RQ-10|Los usuarios deben poder solicitar una tarjeta de crédito proporcionando información personal básica, como nombre, documento de identidad, ingresos, gastos y deudas.| Empleado|Giovanny
-RQ-11|Los usuarios deben poder registrarse en la plataforma virtual digitando un nombre de usuario, una contraseña, numero de telefono y su correo electronico 
+RQ-11|Los usuarios deben poder registrarse en la plataforma virtual digitando un nombre de usuario, una contraseña, numero de telefono y su correo electronico|Cliente| Giovanny
