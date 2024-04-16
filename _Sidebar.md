@@ -3,6 +3,9 @@
 * [Enunciado del proyecto](Enunciado-Del-Proyecto)
 * [Modelo Conceptual](Modelo-Conceptual)
 ---------
+### Diseño
+* [Flujo de Trabajo](Flujo-de-Trabajo)
+---------
 #### Análisis
 * [Requerimientos](requerimientos)
 * [Casos de Uso](Casos-de-Uso)
